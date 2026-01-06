@@ -1,0 +1,55 @@
+services:
+
+
+  postgres_analytics:
+    image: postgres:15
+    container_name: analytics_postgres_db
+    environment:
+      POSTGRES_DB: analytics
+      POSTGRES_USER: analytics
+      POSTGRES_PASSWORD: analytics
+    ports:
+      - "5433:5432"
+      
+  airflow:
+    image: apache/airflow:2.8.1
+    container_name: analytics_airflow
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./airflow:/opt/airflow
+      - ./data:/opt/airflow/data
+      - ./sql:/opt/airflow/sql
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__WEBSERVER__WEB_SERVER_HOST: 0.0.0.0
+    command: >
+      bash -c "
+      airflow db migrate &&
+      airflow users create
+        --username admin
+        --password admin
+        --firstname Admin
+        --lastname User
+        --role Admin
+        --email admin@example.com || true &&
+      airflow scheduler & 
+      exec airflow webserver
+      "
+
+  superset:
+    image: apache/superset:3.0.0
+    container_name: analytics_superset
+    ports:
+      - "8088:8088"
+    volumes:
+      - ./superset:/app/superset_home
+    environment:
+      SUPERSET_SECRET_KEY: superset_secret
+    command: >
+      gunicorn
+      --bind 0.0.0.0:8088
+      --workers 2
+      --threads 4
+      --timeout 120
+      "superset.app:create_app()"

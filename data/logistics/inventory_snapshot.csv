@@ -1,0 +1,5 @@
+snapshot_date,hub_id,item_id,opening_stock,closing_stock
+2024-01-10,HUB_BERLIN,A101,120,45
+2024-01-10,HUB_BERLIN,A102,80,30
+2024-01-10,HUB_PARIS,A101,60,10
+2024-01-10,HUB_PARIS,A103,40,35

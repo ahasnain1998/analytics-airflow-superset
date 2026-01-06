@@ -1,0 +1,1015 @@
+[2026-01-01T00:02:52.864+0000] {processor.py:161} INFO - Started process (PID=4726) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:02:52.867+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T00:02:52.868+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:02:52.867+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:02:52.895+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:02:52.944+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:02:52.944+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T00:02:52.959+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:02:52.959+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T00:02:52.989+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.141 seconds
+[2026-01-01T00:04:12.598+0000] {processor.py:161} INFO - Started process (PID=4731) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:04:12.601+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T00:04:12.603+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:04:12.602+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:04:12.637+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:04:12.690+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:04:12.690+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T00:04:12.710+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:04:12.710+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T00:04:12.739+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.148 seconds
+[2026-01-01T00:20:32.781+0000] {processor.py:161} INFO - Started process (PID=4732) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:20:32.787+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T00:20:32.790+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:20:32.789+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:20:32.851+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:20:32.930+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:20:32.930+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T00:20:32.964+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:20:32.964+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T00:20:33.012+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.252 seconds
+[2026-01-01T00:22:16.349+0000] {processor.py:161} INFO - Started process (PID=4737) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:22:16.357+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T00:22:16.359+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:22:16.358+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:22:16.381+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:22:16.424+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:22:16.424+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T00:22:16.445+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:22:16.445+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T00:22:16.476+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.137 seconds
+[2026-01-01T00:40:13.633+0000] {processor.py:161} INFO - Started process (PID=4744) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:40:13.642+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T00:40:13.649+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:40:13.645+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:40:13.782+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:40:13.998+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:40:13.997+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T00:40:14.049+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:40:14.048+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T00:40:14.175+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.566 seconds
+[2026-01-01T00:40:44.894+0000] {processor.py:161} INFO - Started process (PID=4749) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:40:44.897+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T00:40:44.899+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:40:44.898+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:40:44.926+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:40:44.977+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:40:44.976+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T00:40:44.995+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:40:44.995+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T00:40:45.031+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.153 seconds
+[2026-01-01T00:41:15.220+0000] {processor.py:161} INFO - Started process (PID=4750) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:41:15.223+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T00:41:15.225+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:41:15.224+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:41:15.257+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:41:15.303+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:41:15.303+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T00:41:15.322+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:41:15.322+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T00:41:15.351+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.143 seconds
+[2026-01-01T00:41:45.559+0000] {processor.py:161} INFO - Started process (PID=4751) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:41:45.562+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T00:41:45.563+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:41:45.563+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:41:45.596+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:41:45.644+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:41:45.644+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T00:41:45.659+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:41:45.659+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T00:41:45.688+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.138 seconds
+[2026-01-01T00:42:15.908+0000] {processor.py:161} INFO - Started process (PID=4752) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:42:15.912+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T00:42:15.913+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:42:15.913+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:42:15.942+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:42:16.002+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:42:16.002+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T00:42:16.029+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:42:16.028+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T00:42:16.053+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.159 seconds
+[2026-01-01T00:58:08.656+0000] {processor.py:161} INFO - Started process (PID=4753) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:58:08.659+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T00:58:08.660+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:58:08.659+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:58:08.692+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:58:08.745+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:58:08.745+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T00:58:08.763+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:58:08.763+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T00:58:08.790+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.142 seconds
+[2026-01-01T00:59:28.242+0000] {processor.py:161} INFO - Started process (PID=4758) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:59:28.245+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T00:59:28.250+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:59:28.247+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:59:28.284+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T00:59:28.342+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:59:28.342+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T00:59:28.366+0000] {logging_mixin.py:188} INFO - [2026-01-01T00:59:28.366+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T00:59:28.389+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.156 seconds
+[2026-01-01T01:15:23.627+0000] {processor.py:161} INFO - Started process (PID=4761) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T01:15:23.630+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T01:15:23.635+0000] {logging_mixin.py:188} INFO - [2026-01-01T01:15:23.634+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T01:15:23.672+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T01:15:23.731+0000] {logging_mixin.py:188} INFO - [2026-01-01T01:15:23.731+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T01:15:23.753+0000] {logging_mixin.py:188} INFO - [2026-01-01T01:15:23.753+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T01:15:23.796+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.181 seconds
+[2026-01-01T01:31:19.259+0000] {processor.py:161} INFO - Started process (PID=4766) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T01:31:19.268+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T01:31:19.282+0000] {logging_mixin.py:188} INFO - [2026-01-01T01:31:19.278+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T01:31:19.422+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T01:31:19.508+0000] {logging_mixin.py:188} INFO - [2026-01-01T01:31:19.508+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T01:31:19.538+0000] {logging_mixin.py:188} INFO - [2026-01-01T01:31:19.537+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T01:31:19.595+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.365 seconds
+[2026-01-01T01:55:30.795+0000] {processor.py:161} INFO - Started process (PID=4771) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T01:55:30.798+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T01:55:30.799+0000] {logging_mixin.py:188} INFO - [2026-01-01T01:55:30.798+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T01:55:30.823+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T01:55:30.860+0000] {logging_mixin.py:188} INFO - [2026-01-01T01:55:30.860+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T01:55:30.880+0000] {logging_mixin.py:188} INFO - [2026-01-01T01:55:30.879+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T01:55:30.906+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.118 seconds
+[2026-01-01T01:56:25.893+0000] {processor.py:161} INFO - Started process (PID=4776) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T01:56:25.896+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T01:56:25.902+0000] {logging_mixin.py:188} INFO - [2026-01-01T01:56:25.901+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T01:56:25.925+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T01:56:25.969+0000] {logging_mixin.py:188} INFO - [2026-01-01T01:56:25.969+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T01:56:25.993+0000] {logging_mixin.py:188} INFO - [2026-01-01T01:56:25.993+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T01:56:26.019+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.143 seconds
+[2026-01-01T02:12:59.660+0000] {processor.py:161} INFO - Started process (PID=4779) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:12:59.671+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T02:12:59.678+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:12:59.676+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:12:59.778+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:13:00.059+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:13:00.058+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T02:13:00.143+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:13:00.142+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T02:13:00.272+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.635 seconds
+[2026-01-01T02:19:28.157+0000] {processor.py:161} INFO - Started process (PID=4784) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:19:28.160+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T02:19:28.163+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:19:28.162+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:19:28.222+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:19:28.293+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:19:28.293+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T02:19:28.319+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:19:28.318+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T02:19:28.359+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.222 seconds
+[2026-01-01T02:20:00.171+0000] {processor.py:161} INFO - Started process (PID=4789) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:20:00.202+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T02:20:00.226+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:20:00.211+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:20:00.435+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:20:01.110+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:20:01.109+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T02:20:01.162+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:20:01.161+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T02:20:01.228+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 1.122 seconds
+[2026-01-01T02:20:31.790+0000] {processor.py:161} INFO - Started process (PID=4790) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:20:31.800+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T02:20:31.809+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:20:31.806+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:20:32.056+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:20:32.390+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:20:32.389+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T02:20:32.504+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:20:32.504+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T02:20:32.583+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.892 seconds
+[2026-01-01T02:21:02.937+0000] {processor.py:161} INFO - Started process (PID=4791) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:21:02.941+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T02:21:02.943+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:21:02.942+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:21:02.978+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:21:03.026+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:21:03.025+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T02:21:03.044+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:21:03.044+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T02:21:03.084+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.171 seconds
+[2026-01-01T02:21:33.406+0000] {processor.py:161} INFO - Started process (PID=4792) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:21:33.411+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T02:21:33.419+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:21:33.417+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:21:33.453+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:21:33.511+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:21:33.511+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T02:21:33.536+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:21:33.536+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T02:21:33.564+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.172 seconds
+[2026-01-01T02:37:21.614+0000] {processor.py:161} INFO - Started process (PID=4793) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:37:21.622+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T02:37:21.625+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:37:21.623+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:37:21.678+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:37:21.754+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:37:21.754+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T02:37:21.790+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:37:21.789+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T02:37:21.850+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.255 seconds
+[2026-01-01T02:53:41.794+0000] {processor.py:161} INFO - Started process (PID=4800) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:53:41.804+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T02:53:41.814+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:53:41.808+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:53:42.079+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:53:42.412+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:53:42.406+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T02:53:42.467+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:53:42.466+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T02:53:42.522+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.766 seconds
+[2026-01-01T02:55:00.393+0000] {processor.py:161} INFO - Started process (PID=4805) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:55:00.395+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T02:55:00.397+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:55:00.396+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:55:00.431+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T02:55:00.508+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:55:00.507+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T02:55:00.529+0000] {logging_mixin.py:188} INFO - [2026-01-01T02:55:00.529+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T02:55:00.557+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.169 seconds
+[2026-01-01T03:11:46.196+0000] {processor.py:161} INFO - Started process (PID=4806) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T03:11:46.213+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T03:11:46.218+0000] {logging_mixin.py:188} INFO - [2026-01-01T03:11:46.215+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T03:11:46.296+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T03:11:46.406+0000] {logging_mixin.py:188} INFO - [2026-01-01T03:11:46.405+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T03:11:46.441+0000] {logging_mixin.py:188} INFO - [2026-01-01T03:11:46.440+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T03:11:46.517+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.390 seconds
+[2026-01-01T03:30:16.290+0000] {processor.py:161} INFO - Started process (PID=4813) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T03:30:16.296+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T03:30:16.303+0000] {logging_mixin.py:188} INFO - [2026-01-01T03:30:16.300+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T03:30:16.390+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T03:30:16.517+0000] {logging_mixin.py:188} INFO - [2026-01-01T03:30:16.516+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T03:30:16.583+0000] {logging_mixin.py:188} INFO - [2026-01-01T03:30:16.582+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T03:30:16.696+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.429 seconds
+[2026-01-01T03:32:00.181+0000] {processor.py:161} INFO - Started process (PID=4818) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T03:32:00.185+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T03:32:00.187+0000] {logging_mixin.py:188} INFO - [2026-01-01T03:32:00.186+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T03:32:00.226+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T03:32:00.284+0000] {logging_mixin.py:188} INFO - [2026-01-01T03:32:00.284+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T03:32:00.303+0000] {logging_mixin.py:188} INFO - [2026-01-01T03:32:00.302+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T03:32:00.332+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.163 seconds
+[2026-01-01T04:06:43.346+0000] {processor.py:161} INFO - Started process (PID=4823) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T04:06:43.361+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T04:06:43.365+0000] {logging_mixin.py:188} INFO - [2026-01-01T04:06:43.363+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T04:06:43.446+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T04:06:43.585+0000] {logging_mixin.py:188} INFO - [2026-01-01T04:06:43.585+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T04:06:43.650+0000] {logging_mixin.py:188} INFO - [2026-01-01T04:06:43.648+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T04:06:43.811+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.477 seconds
+[2026-01-01T04:22:32.278+0000] {processor.py:161} INFO - Started process (PID=4828) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T04:22:32.284+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T04:22:32.286+0000] {logging_mixin.py:188} INFO - [2026-01-01T04:22:32.285+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T04:22:32.339+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T04:22:32.435+0000] {logging_mixin.py:188} INFO - [2026-01-01T04:22:32.435+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T04:22:32.466+0000] {logging_mixin.py:188} INFO - [2026-01-01T04:22:32.466+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T04:22:32.510+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.244 seconds
+[2026-01-01T04:38:46.008+0000] {processor.py:161} INFO - Started process (PID=4835) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T04:38:46.019+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T04:38:46.033+0000] {logging_mixin.py:188} INFO - [2026-01-01T04:38:46.025+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T04:38:46.122+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T04:38:46.234+0000] {logging_mixin.py:188} INFO - [2026-01-01T04:38:46.233+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T04:38:46.294+0000] {logging_mixin.py:188} INFO - [2026-01-01T04:38:46.293+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T04:38:46.383+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.409 seconds
+[2026-01-01T04:55:07.099+0000] {processor.py:161} INFO - Started process (PID=4840) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T04:55:07.105+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T04:55:07.111+0000] {logging_mixin.py:188} INFO - [2026-01-01T04:55:07.109+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T04:55:07.188+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T04:55:07.279+0000] {logging_mixin.py:188} INFO - [2026-01-01T04:55:07.279+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T04:55:07.332+0000] {logging_mixin.py:188} INFO - [2026-01-01T04:55:07.331+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T04:55:07.465+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.379 seconds
+[2026-01-01T04:56:51.541+0000] {processor.py:161} INFO - Started process (PID=4845) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T04:56:51.547+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T04:56:51.549+0000] {logging_mixin.py:188} INFO - [2026-01-01T04:56:51.548+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T04:56:51.588+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T04:56:51.628+0000] {logging_mixin.py:188} INFO - [2026-01-01T04:56:51.627+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T04:56:51.649+0000] {logging_mixin.py:188} INFO - [2026-01-01T04:56:51.649+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T04:56:51.684+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.150 seconds
+[2026-01-01T05:15:18.632+0000] {processor.py:161} INFO - Started process (PID=4852) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T05:15:18.639+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T05:15:18.642+0000] {logging_mixin.py:188} INFO - [2026-01-01T05:15:18.641+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T05:15:18.696+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T05:15:18.774+0000] {logging_mixin.py:188} INFO - [2026-01-01T05:15:18.773+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T05:15:18.805+0000] {logging_mixin.py:188} INFO - [2026-01-01T05:15:18.805+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T05:15:18.871+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.247 seconds
+[2026-01-01T05:23:34.971+0000] {processor.py:161} INFO - Started process (PID=4857) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T05:23:34.974+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T05:23:34.978+0000] {logging_mixin.py:188} INFO - [2026-01-01T05:23:34.976+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T05:23:35.033+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T05:23:35.109+0000] {logging_mixin.py:188} INFO - [2026-01-01T05:23:35.108+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T05:23:35.136+0000] {logging_mixin.py:188} INFO - [2026-01-01T05:23:35.135+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T05:23:35.202+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.245 seconds
+[2026-01-01T05:39:28.978+0000] {processor.py:161} INFO - Started process (PID=4862) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T05:39:28.982+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T05:39:28.987+0000] {logging_mixin.py:188} INFO - [2026-01-01T05:39:28.986+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T05:39:29.015+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T05:39:29.059+0000] {logging_mixin.py:188} INFO - [2026-01-01T05:39:29.059+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T05:39:29.079+0000] {logging_mixin.py:188} INFO - [2026-01-01T05:39:29.079+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T05:39:29.106+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.138 seconds
+[2026-01-01T05:40:24.326+0000] {processor.py:161} INFO - Started process (PID=4869) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T05:40:24.329+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T05:40:24.332+0000] {logging_mixin.py:188} INFO - [2026-01-01T05:40:24.331+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T05:40:24.365+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T05:40:24.421+0000] {logging_mixin.py:188} INFO - [2026-01-01T05:40:24.420+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T05:40:24.437+0000] {logging_mixin.py:188} INFO - [2026-01-01T05:40:24.437+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T05:40:24.460+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.145 seconds
+[2026-01-01T06:11:18.075+0000] {processor.py:161} INFO - Started process (PID=4870) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T06:11:18.078+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T06:11:18.080+0000] {logging_mixin.py:188} INFO - [2026-01-01T06:11:18.079+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T06:11:18.113+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T06:11:18.162+0000] {logging_mixin.py:188} INFO - [2026-01-01T06:11:18.162+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T06:11:18.183+0000] {logging_mixin.py:188} INFO - [2026-01-01T06:11:18.182+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T06:11:18.218+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.157 seconds
+[2026-01-01T06:13:09.987+0000] {processor.py:161} INFO - Started process (PID=4875) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T06:13:09.994+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T06:13:09.997+0000] {logging_mixin.py:188} INFO - [2026-01-01T06:13:09.996+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T06:13:10.034+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T06:13:10.086+0000] {logging_mixin.py:188} INFO - [2026-01-01T06:13:10.086+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T06:13:10.106+0000] {logging_mixin.py:188} INFO - [2026-01-01T06:13:10.106+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T06:13:10.138+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.159 seconds
+[2026-01-01T06:40:22.197+0000] {processor.py:161} INFO - Started process (PID=4880) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T06:40:22.212+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T06:40:22.228+0000] {logging_mixin.py:188} INFO - [2026-01-01T06:40:22.221+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T06:40:22.423+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T06:40:22.798+0000] {logging_mixin.py:188} INFO - [2026-01-01T06:40:22.796+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T06:40:22.868+0000] {logging_mixin.py:188} INFO - [2026-01-01T06:40:22.866+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T06:40:23.163+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 1.008 seconds
+[2026-01-01T06:56:16.730+0000] {processor.py:161} INFO - Started process (PID=4885) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T06:56:16.737+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T06:56:16.741+0000] {logging_mixin.py:188} INFO - [2026-01-01T06:56:16.739+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T06:56:16.804+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T06:56:16.882+0000] {logging_mixin.py:188} INFO - [2026-01-01T06:56:16.881+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T06:56:16.910+0000] {logging_mixin.py:188} INFO - [2026-01-01T06:56:16.910+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T06:56:16.971+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.259 seconds
+[2026-01-01T06:57:11.647+0000] {processor.py:161} INFO - Started process (PID=4891) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T06:57:11.651+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T06:57:11.653+0000] {logging_mixin.py:188} INFO - [2026-01-01T06:57:11.652+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T06:57:11.697+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T06:57:11.743+0000] {logging_mixin.py:188} INFO - [2026-01-01T06:57:11.743+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T06:57:11.760+0000] {logging_mixin.py:188} INFO - [2026-01-01T06:57:11.760+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T06:57:11.792+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.159 seconds
+[2026-01-01T07:13:07.754+0000] {processor.py:161} INFO - Started process (PID=4892) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T07:13:07.761+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T07:13:07.765+0000] {logging_mixin.py:188} INFO - [2026-01-01T07:13:07.763+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T07:13:07.823+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T07:13:07.921+0000] {logging_mixin.py:188} INFO - [2026-01-01T07:13:07.920+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T07:13:07.963+0000] {logging_mixin.py:188} INFO - [2026-01-01T07:13:07.962+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T07:13:08.031+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.294 seconds
+[2026-01-01T07:14:01.668+0000] {processor.py:161} INFO - Started process (PID=4897) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T07:14:01.676+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T07:14:01.678+0000] {logging_mixin.py:188} INFO - [2026-01-01T07:14:01.677+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T07:14:01.720+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T07:14:01.772+0000] {logging_mixin.py:188} INFO - [2026-01-01T07:14:01.771+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T07:14:01.793+0000] {logging_mixin.py:188} INFO - [2026-01-01T07:14:01.793+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T07:14:01.820+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.166 seconds
+[2026-01-01T07:25:35.557+0000] {processor.py:161} INFO - Started process (PID=4900) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T07:25:35.565+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T07:25:35.572+0000] {logging_mixin.py:188} INFO - [2026-01-01T07:25:35.570+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T07:25:35.644+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T07:25:35.794+0000] {logging_mixin.py:188} INFO - [2026-01-01T07:25:35.792+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T07:25:35.840+0000] {logging_mixin.py:188} INFO - [2026-01-01T07:25:35.838+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T07:25:35.943+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.403 seconds
+[2026-01-01T07:42:19.423+0000] {processor.py:161} INFO - Started process (PID=4905) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T07:42:19.425+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T07:42:19.427+0000] {logging_mixin.py:188} INFO - [2026-01-01T07:42:19.427+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T07:42:19.496+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T07:42:19.668+0000] {logging_mixin.py:188} INFO - [2026-01-01T07:42:19.667+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T07:42:19.738+0000] {logging_mixin.py:188} INFO - [2026-01-01T07:42:19.737+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T07:42:19.935+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.527 seconds
+[2026-01-01T07:43:38.822+0000] {processor.py:161} INFO - Started process (PID=4910) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T07:43:38.827+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T07:43:38.830+0000] {logging_mixin.py:188} INFO - [2026-01-01T07:43:38.829+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T07:43:38.859+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T07:43:38.907+0000] {logging_mixin.py:188} INFO - [2026-01-01T07:43:38.907+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T07:43:38.921+0000] {logging_mixin.py:188} INFO - [2026-01-01T07:43:38.921+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T07:43:38.944+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.134 seconds
+[2026-01-01T08:00:22.294+0000] {processor.py:161} INFO - Started process (PID=4911) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:00:22.301+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T08:00:22.307+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:00:22.304+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:00:22.379+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:00:22.504+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:00:22.503+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T08:00:22.545+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:00:22.545+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T08:00:22.678+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.399 seconds
+[2026-01-01T08:17:30.762+0000] {processor.py:161} INFO - Started process (PID=4916) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:17:30.784+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T08:17:30.798+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:17:30.795+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:17:30.919+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:17:31.098+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:17:31.097+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T08:17:31.164+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:17:31.163+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T08:17:31.274+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.552 seconds
+[2026-01-01T08:19:39.221+0000] {processor.py:161} INFO - Started process (PID=4923) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:19:39.228+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T08:19:39.234+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:19:39.232+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:19:39.308+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:19:39.414+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:19:39.413+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T08:19:39.449+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:19:39.449+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T08:19:39.528+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.339 seconds
+[2026-01-01T08:20:34.167+0000] {processor.py:161} INFO - Started process (PID=4928) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:20:34.174+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T08:20:34.181+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:20:34.176+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:20:34.205+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:20:34.242+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:20:34.241+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T08:20:34.256+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:20:34.255+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T08:20:34.281+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.137 seconds
+[2026-01-01T08:26:53.634+0000] {processor.py:161} INFO - Started process (PID=4929) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:26:53.637+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T08:26:53.639+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:26:53.638+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:26:53.671+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:26:53.713+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:26:53.713+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T08:26:53.733+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:26:53.733+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T08:26:53.756+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.128 seconds
+[2026-01-01T08:45:18.740+0000] {processor.py:161} INFO - Started process (PID=4936) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:45:18.745+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T08:45:18.747+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:45:18.746+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:45:18.777+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:45:18.825+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:45:18.825+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T08:45:18.842+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:45:18.842+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T08:45:18.888+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.157 seconds
+[2026-01-01T08:46:33.800+0000] {processor.py:161} INFO - Started process (PID=4941) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:46:33.807+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T08:46:33.809+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:46:33.809+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:46:33.838+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:46:33.889+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:46:33.888+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T08:46:33.903+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:46:33.903+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T08:46:33.929+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.141 seconds
+[2026-01-01T08:47:27.694+0000] {processor.py:161} INFO - Started process (PID=4942) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:47:27.698+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T08:47:27.700+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:47:27.699+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:47:27.739+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T08:47:27.793+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:47:27.793+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T08:47:27.809+0000] {logging_mixin.py:188} INFO - [2026-01-01T08:47:27.809+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T08:47:27.835+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.153 seconds
+[2026-01-01T09:03:47.688+0000] {processor.py:161} INFO - Started process (PID=4947) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:03:47.696+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T09:03:47.707+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:03:47.704+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:03:47.789+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:03:47.892+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:03:47.892+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T09:03:47.924+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:03:47.923+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T09:03:47.991+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.353 seconds
+[2026-01-01T09:05:31.965+0000] {processor.py:161} INFO - Started process (PID=4954) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:05:31.970+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T09:05:31.972+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:05:31.971+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:05:32.006+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:05:32.063+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:05:32.063+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T09:05:32.085+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:05:32.085+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T09:05:32.119+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.164 seconds
+[2026-01-01T09:22:19.742+0000] {processor.py:161} INFO - Started process (PID=4959) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:22:19.758+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T09:22:19.772+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:22:19.767+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:22:19.933+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:22:20.107+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:22:20.106+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T09:22:20.148+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:22:20.147+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T09:22:20.226+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.520 seconds
+[2026-01-01T09:23:38.772+0000] {processor.py:161} INFO - Started process (PID=4964) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:23:38.775+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T09:23:38.776+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:23:38.776+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:23:38.801+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:23:38.842+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:23:38.842+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T09:23:38.859+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:23:38.859+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T09:23:38.883+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.118 seconds
+[2026-01-01T09:24:09.963+0000] {processor.py:161} INFO - Started process (PID=4965) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:24:09.966+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T09:24:09.968+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:24:09.967+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:24:09.991+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:24:10.027+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:24:10.027+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T09:24:10.041+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:24:10.041+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T09:24:10.067+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.113 seconds
+[2026-01-01T09:43:45.329+0000] {processor.py:161} INFO - Started process (PID=4968) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:43:45.334+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T09:43:45.337+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:43:45.335+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:43:45.380+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:43:45.463+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:43:45.463+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T09:43:45.497+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:43:45.497+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T09:43:45.607+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.288 seconds
+[2026-01-01T09:45:03.902+0000] {processor.py:161} INFO - Started process (PID=4973) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:45:03.905+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T09:45:03.907+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:45:03.906+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:45:03.941+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:45:03.989+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:45:03.989+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T09:45:04.002+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:45:04.002+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T09:45:04.024+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.130 seconds
+[2026-01-01T09:52:41.060+0000] {processor.py:161} INFO - Started process (PID=4974) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:52:41.067+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T09:52:41.080+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:52:41.075+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:52:41.185+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T09:52:41.314+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:52:41.313+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T09:52:41.373+0000] {logging_mixin.py:188} INFO - [2026-01-01T09:52:41.373+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T09:52:41.488+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.458 seconds
+[2026-01-01T10:09:25.522+0000] {processor.py:161} INFO - Started process (PID=4981) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T10:09:25.526+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T10:09:25.528+0000] {logging_mixin.py:188} INFO - [2026-01-01T10:09:25.527+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T10:09:25.558+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T10:09:25.613+0000] {logging_mixin.py:188} INFO - [2026-01-01T10:09:25.613+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T10:09:25.632+0000] {logging_mixin.py:188} INFO - [2026-01-01T10:09:25.632+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T10:09:25.663+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.154 seconds
+[2026-01-01T10:27:52.043+0000] {processor.py:161} INFO - Started process (PID=4986) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T10:27:52.048+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T10:27:52.054+0000] {logging_mixin.py:188} INFO - [2026-01-01T10:27:52.051+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T10:27:52.119+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T10:27:52.253+0000] {logging_mixin.py:188} INFO - [2026-01-01T10:27:52.252+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T10:27:52.345+0000] {logging_mixin.py:188} INFO - [2026-01-01T10:27:52.343+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T10:27:52.616+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.594 seconds
+[2026-01-01T10:29:36.666+0000] {processor.py:161} INFO - Started process (PID=4991) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T10:29:36.671+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T10:29:36.675+0000] {logging_mixin.py:188} INFO - [2026-01-01T10:29:36.673+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T10:29:36.705+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T10:29:36.740+0000] {logging_mixin.py:188} INFO - [2026-01-01T10:29:36.740+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T10:29:36.754+0000] {logging_mixin.py:188} INFO - [2026-01-01T10:29:36.754+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T10:29:36.781+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.127 seconds
+[2026-01-01T10:45:30.886+0000] {processor.py:161} INFO - Started process (PID=4996) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T10:45:30.895+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T10:45:30.904+0000] {logging_mixin.py:188} INFO - [2026-01-01T10:45:30.901+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T10:45:30.982+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T10:45:31.051+0000] {logging_mixin.py:188} INFO - [2026-01-01T10:45:31.050+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T10:45:31.072+0000] {logging_mixin.py:188} INFO - [2026-01-01T10:45:31.071+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T10:45:31.112+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.275 seconds
+[2026-01-01T11:01:27.676+0000] {processor.py:161} INFO - Started process (PID=5003) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T11:01:27.682+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T11:01:27.689+0000] {logging_mixin.py:188} INFO - [2026-01-01T11:01:27.686+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T11:01:27.731+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T11:01:27.778+0000] {logging_mixin.py:188} INFO - [2026-01-01T11:01:27.777+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T11:01:27.801+0000] {logging_mixin.py:188} INFO - [2026-01-01T11:01:27.801+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T11:01:27.850+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.193 seconds
+[2026-01-01T11:02:42.019+0000] {processor.py:161} INFO - Started process (PID=5006) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T11:02:42.023+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T11:02:42.024+0000] {logging_mixin.py:188} INFO - [2026-01-01T11:02:42.024+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T11:02:42.052+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T11:02:42.092+0000] {logging_mixin.py:188} INFO - [2026-01-01T11:02:42.092+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T11:02:42.113+0000] {logging_mixin.py:188} INFO - [2026-01-01T11:02:42.112+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T11:02:42.135+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.125 seconds
+[2026-01-01T11:04:26.664+0000] {processor.py:161} INFO - Started process (PID=5007) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T11:04:26.669+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T11:04:26.671+0000] {logging_mixin.py:188} INFO - [2026-01-01T11:04:26.670+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T11:04:26.707+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T11:04:26.756+0000] {logging_mixin.py:188} INFO - [2026-01-01T11:04:26.756+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T11:04:26.771+0000] {logging_mixin.py:188} INFO - [2026-01-01T11:04:26.770+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T11:04:26.793+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.139 seconds
+[2026-01-01T11:23:15.403+0000] {processor.py:161} INFO - Started process (PID=5012) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T11:23:15.405+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T11:23:15.407+0000] {logging_mixin.py:188} INFO - [2026-01-01T11:23:15.406+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T11:23:15.434+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T11:23:15.472+0000] {logging_mixin.py:188} INFO - [2026-01-01T11:23:15.471+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T11:23:15.488+0000] {logging_mixin.py:188} INFO - [2026-01-01T11:23:15.488+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T11:23:15.528+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.131 seconds
+[2026-01-01T11:28:54.036+0000] {processor.py:161} INFO - Started process (PID=5017) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T11:28:54.045+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T11:28:54.049+0000] {logging_mixin.py:188} INFO - [2026-01-01T11:28:54.047+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T11:28:54.123+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T11:28:54.227+0000] {logging_mixin.py:188} INFO - [2026-01-01T11:28:54.227+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T11:28:54.255+0000] {logging_mixin.py:188} INFO - [2026-01-01T11:28:54.255+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T11:28:54.317+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.294 seconds
+[2026-01-01T11:45:19.891+0000] {processor.py:161} INFO - Started process (PID=5024) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T11:45:19.894+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T11:45:19.917+0000] {logging_mixin.py:188} INFO - [2026-01-01T11:45:19.902+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T11:45:19.985+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T11:45:20.059+0000] {logging_mixin.py:188} INFO - [2026-01-01T11:45:20.059+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T11:45:20.092+0000] {logging_mixin.py:188} INFO - [2026-01-01T11:45:20.091+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T11:45:20.162+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.288 seconds
+[2026-01-01T11:46:13.359+0000] {processor.py:161} INFO - Started process (PID=5029) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T11:46:13.362+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T11:46:13.365+0000] {logging_mixin.py:188} INFO - [2026-01-01T11:46:13.364+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T11:46:13.394+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T11:46:13.438+0000] {logging_mixin.py:188} INFO - [2026-01-01T11:46:13.437+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T11:46:13.452+0000] {logging_mixin.py:188} INFO - [2026-01-01T11:46:13.452+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T11:46:13.474+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.128 seconds
+[2026-01-01T12:02:33.409+0000] {processor.py:161} INFO - Started process (PID=5030) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T12:02:33.414+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T12:02:33.421+0000] {logging_mixin.py:188} INFO - [2026-01-01T12:02:33.416+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T12:02:33.486+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T12:02:33.588+0000] {logging_mixin.py:188} INFO - [2026-01-01T12:02:33.588+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T12:02:33.622+0000] {logging_mixin.py:188} INFO - [2026-01-01T12:02:33.622+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T12:02:33.703+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.306 seconds
+[2026-01-01T12:04:42.761+0000] {processor.py:161} INFO - Started process (PID=5035) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T12:04:42.767+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T12:04:42.770+0000] {logging_mixin.py:188} INFO - [2026-01-01T12:04:42.769+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T12:04:42.849+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T12:04:42.954+0000] {logging_mixin.py:188} INFO - [2026-01-01T12:04:42.951+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T12:04:42.988+0000] {logging_mixin.py:188} INFO - [2026-01-01T12:04:42.988+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T12:04:43.050+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.334 seconds
+[2026-01-01T12:23:10.909+0000] {processor.py:161} INFO - Started process (PID=5042) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T12:23:10.916+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T12:23:10.935+0000] {logging_mixin.py:188} INFO - [2026-01-01T12:23:10.925+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T12:23:11.067+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T12:23:11.262+0000] {logging_mixin.py:188} INFO - [2026-01-01T12:23:11.261+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T12:23:11.340+0000] {logging_mixin.py:188} INFO - [2026-01-01T12:23:11.339+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T12:23:11.580+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.768 seconds
+[2026-01-01T12:30:10.019+0000] {processor.py:161} INFO - Started process (PID=5050) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T12:30:10.021+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T12:30:10.024+0000] {logging_mixin.py:188} INFO - [2026-01-01T12:30:10.023+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T12:30:10.050+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T12:30:10.101+0000] {logging_mixin.py:188} INFO - [2026-01-01T12:30:10.101+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T12:30:10.120+0000] {logging_mixin.py:188} INFO - [2026-01-01T12:30:10.120+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T12:30:10.156+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.145 seconds
+[2026-01-01T12:31:02.488+0000] {processor.py:161} INFO - Started process (PID=5052) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T12:31:02.491+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T12:31:02.493+0000] {logging_mixin.py:188} INFO - [2026-01-01T12:31:02.492+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T12:31:02.528+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T12:31:02.580+0000] {logging_mixin.py:188} INFO - [2026-01-01T12:31:02.580+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T12:31:02.595+0000] {logging_mixin.py:188} INFO - [2026-01-01T12:31:02.595+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T12:31:02.623+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.148 seconds
+[2026-01-01T12:47:47.723+0000] {processor.py:161} INFO - Started process (PID=5054) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T12:47:47.728+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T12:47:47.730+0000] {logging_mixin.py:188} INFO - [2026-01-01T12:47:47.729+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T12:47:47.778+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T12:47:47.855+0000] {logging_mixin.py:188} INFO - [2026-01-01T12:47:47.854+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T12:47:47.877+0000] {logging_mixin.py:188} INFO - [2026-01-01T12:47:47.877+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T12:47:47.918+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.209 seconds
+[2026-01-01T12:49:31.905+0000] {processor.py:161} INFO - Started process (PID=5060) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T12:49:31.907+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T12:49:31.909+0000] {logging_mixin.py:188} INFO - [2026-01-01T12:49:31.908+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T12:49:31.942+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T12:49:31.984+0000] {logging_mixin.py:188} INFO - [2026-01-01T12:49:31.984+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T12:49:32.005+0000] {logging_mixin.py:188} INFO - [2026-01-01T12:49:32.005+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T12:49:32.032+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.135 seconds
+[2026-01-01T13:05:53.222+0000] {processor.py:161} INFO - Started process (PID=5065) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T13:05:53.227+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T13:05:53.234+0000] {logging_mixin.py:188} INFO - [2026-01-01T13:05:53.229+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T13:05:53.279+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T13:05:53.342+0000] {logging_mixin.py:188} INFO - [2026-01-01T13:05:53.341+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T13:05:53.375+0000] {logging_mixin.py:188} INFO - [2026-01-01T13:05:53.375+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T13:05:53.441+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.229 seconds
+[2026-01-01T13:21:47.857+0000] {processor.py:161} INFO - Started process (PID=5072) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T13:21:47.882+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T13:21:47.982+0000] {logging_mixin.py:188} INFO - [2026-01-01T13:21:47.896+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T13:21:48.322+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T13:21:48.465+0000] {logging_mixin.py:188} INFO - [2026-01-01T13:21:48.465+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T13:21:48.515+0000] {logging_mixin.py:188} INFO - [2026-01-01T13:21:48.515+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T13:21:48.576+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.830 seconds
+[2026-01-01T13:23:31.370+0000] {processor.py:161} INFO - Started process (PID=5077) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T13:23:31.374+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T13:23:31.376+0000] {logging_mixin.py:188} INFO - [2026-01-01T13:23:31.375+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T13:23:31.411+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T13:23:31.457+0000] {logging_mixin.py:188} INFO - [2026-01-01T13:23:31.457+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T13:23:31.475+0000] {logging_mixin.py:188} INFO - [2026-01-01T13:23:31.475+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T13:23:31.509+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.155 seconds
+[2026-01-01T13:26:52.102+0000] {processor.py:161} INFO - Started process (PID=5082) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T13:26:52.111+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T13:26:52.114+0000] {logging_mixin.py:188} INFO - [2026-01-01T13:26:52.113+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T13:26:52.190+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T13:26:52.328+0000] {logging_mixin.py:188} INFO - [2026-01-01T13:26:52.327+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T13:26:52.376+0000] {logging_mixin.py:188} INFO - [2026-01-01T13:26:52.376+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T13:26:52.724+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.639 seconds
+[2026-01-01T13:47:08.567+0000] {processor.py:161} INFO - Started process (PID=5087) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T13:47:08.578+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T13:47:08.586+0000] {logging_mixin.py:188} INFO - [2026-01-01T13:47:08.583+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T13:47:08.672+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T13:47:08.827+0000] {logging_mixin.py:188} INFO - [2026-01-01T13:47:08.826+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T13:47:08.858+0000] {logging_mixin.py:188} INFO - [2026-01-01T13:47:08.857+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T13:47:08.938+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.395 seconds
+[2026-01-01T13:48:53.332+0000] {processor.py:161} INFO - Started process (PID=5094) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T13:48:53.337+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T13:48:53.339+0000] {logging_mixin.py:188} INFO - [2026-01-01T13:48:53.338+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T13:48:53.420+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T13:48:53.496+0000] {logging_mixin.py:188} INFO - [2026-01-01T13:48:53.496+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T13:48:53.522+0000] {logging_mixin.py:188} INFO - [2026-01-01T13:48:53.522+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T13:48:53.570+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.266 seconds
+[2026-01-01T14:07:14.645+0000] {processor.py:161} INFO - Started process (PID=5099) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T14:07:14.651+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T14:07:14.662+0000] {logging_mixin.py:188} INFO - [2026-01-01T14:07:14.655+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T14:07:14.788+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T14:07:14.934+0000] {logging_mixin.py:188} INFO - [2026-01-01T14:07:14.933+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T14:07:15.000+0000] {logging_mixin.py:188} INFO - [2026-01-01T14:07:14.999+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T14:07:15.081+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.459 seconds
+[2026-01-01T14:23:34.168+0000] {processor.py:161} INFO - Started process (PID=5105) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T14:23:34.179+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T14:23:34.189+0000] {logging_mixin.py:188} INFO - [2026-01-01T14:23:34.183+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T14:23:34.296+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T14:23:34.469+0000] {logging_mixin.py:188} INFO - [2026-01-01T14:23:34.468+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T14:23:34.514+0000] {logging_mixin.py:188} INFO - [2026-01-01T14:23:34.514+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T14:23:34.610+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.482 seconds
+[2026-01-01T14:24:54.246+0000] {processor.py:161} INFO - Started process (PID=5111) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T14:24:54.248+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T14:24:54.250+0000] {logging_mixin.py:188} INFO - [2026-01-01T14:24:54.249+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T14:24:54.279+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T14:24:54.316+0000] {logging_mixin.py:188} INFO - [2026-01-01T14:24:54.316+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T14:24:54.332+0000] {logging_mixin.py:188} INFO - [2026-01-01T14:24:54.331+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T14:24:54.356+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.116 seconds
+[2026-01-01T14:47:27.887+0000] {processor.py:161} INFO - Started process (PID=5114) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T14:47:27.903+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T14:47:27.922+0000] {logging_mixin.py:188} INFO - [2026-01-01T14:47:27.914+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T14:47:28.056+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T14:47:28.261+0000] {logging_mixin.py:188} INFO - [2026-01-01T14:47:28.259+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T14:47:28.340+0000] {logging_mixin.py:188} INFO - [2026-01-01T14:47:28.339+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T14:47:28.514+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.665 seconds
+[2026-01-01T14:48:22.858+0000] {processor.py:161} INFO - Started process (PID=5119) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T14:48:22.861+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T14:48:22.864+0000] {logging_mixin.py:188} INFO - [2026-01-01T14:48:22.862+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T14:48:22.900+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T14:48:22.944+0000] {logging_mixin.py:188} INFO - [2026-01-01T14:48:22.944+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T14:48:22.963+0000] {logging_mixin.py:188} INFO - [2026-01-01T14:48:22.963+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T14:48:22.991+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.141 seconds
+[2026-01-01T15:04:30.654+0000] {processor.py:161} INFO - Started process (PID=5121) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T15:04:30.657+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T15:04:30.659+0000] {logging_mixin.py:188} INFO - [2026-01-01T15:04:30.658+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T15:04:30.682+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T15:04:30.725+0000] {logging_mixin.py:188} INFO - [2026-01-01T15:04:30.725+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T15:04:30.739+0000] {logging_mixin.py:188} INFO - [2026-01-01T15:04:30.738+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T15:04:30.777+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.129 seconds
+[2026-01-01T15:07:20.399+0000] {processor.py:161} INFO - Started process (PID=5125) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T15:07:20.408+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T15:07:20.413+0000] {logging_mixin.py:188} INFO - [2026-01-01T15:07:20.411+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T15:07:20.452+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T15:07:20.499+0000] {logging_mixin.py:188} INFO - [2026-01-01T15:07:20.498+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T15:07:20.521+0000] {logging_mixin.py:188} INFO - [2026-01-01T15:07:20.521+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T15:07:20.547+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.157 seconds
+[2026-01-01T15:23:16.503+0000] {processor.py:161} INFO - Started process (PID=5132) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T15:23:16.509+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T15:23:16.513+0000] {logging_mixin.py:188} INFO - [2026-01-01T15:23:16.512+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T15:23:16.573+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T15:23:16.687+0000] {logging_mixin.py:188} INFO - [2026-01-01T15:23:16.686+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T15:23:16.737+0000] {logging_mixin.py:188} INFO - [2026-01-01T15:23:16.736+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T15:23:16.840+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.350 seconds
+[2026-01-01T15:49:01.567+0000] {processor.py:161} INFO - Started process (PID=5137) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T15:49:01.574+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T15:49:01.578+0000] {logging_mixin.py:188} INFO - [2026-01-01T15:49:01.576+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T15:49:01.651+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T15:49:01.741+0000] {logging_mixin.py:188} INFO - [2026-01-01T15:49:01.741+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T15:49:01.772+0000] {logging_mixin.py:188} INFO - [2026-01-01T15:49:01.771+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T15:49:01.839+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.288 seconds
+[2026-01-01T15:50:45.081+0000] {processor.py:161} INFO - Started process (PID=5142) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T15:50:45.085+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T15:50:45.087+0000] {logging_mixin.py:188} INFO - [2026-01-01T15:50:45.086+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T15:50:45.132+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T15:50:45.174+0000] {logging_mixin.py:188} INFO - [2026-01-01T15:50:45.174+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T15:50:45.192+0000] {logging_mixin.py:188} INFO - [2026-01-01T15:50:45.191+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T15:50:45.223+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.152 seconds
+[2026-01-01T15:51:40.508+0000] {processor.py:161} INFO - Started process (PID=5147) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T15:51:40.511+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T15:51:40.513+0000] {logging_mixin.py:188} INFO - [2026-01-01T15:51:40.512+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T15:51:40.543+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T15:51:40.592+0000] {logging_mixin.py:188} INFO - [2026-01-01T15:51:40.592+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T15:51:40.612+0000] {logging_mixin.py:188} INFO - [2026-01-01T15:51:40.612+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T15:51:40.636+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.140 seconds
+[2026-01-01T16:09:23.629+0000] {processor.py:161} INFO - Started process (PID=5150) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T16:09:23.632+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T16:09:23.635+0000] {logging_mixin.py:188} INFO - [2026-01-01T16:09:23.633+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T16:09:23.665+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T16:09:23.701+0000] {logging_mixin.py:188} INFO - [2026-01-01T16:09:23.701+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T16:09:23.728+0000] {logging_mixin.py:188} INFO - [2026-01-01T16:09:23.727+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T16:09:23.831+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.210 seconds
+[2026-01-01T16:10:43.268+0000] {processor.py:161} INFO - Started process (PID=5155) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T16:10:43.271+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T16:10:43.273+0000] {logging_mixin.py:188} INFO - [2026-01-01T16:10:43.272+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T16:10:43.299+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T16:10:43.333+0000] {logging_mixin.py:188} INFO - [2026-01-01T16:10:43.333+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T16:10:43.347+0000] {logging_mixin.py:188} INFO - [2026-01-01T16:10:43.347+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T16:10:43.370+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.109 seconds
+[2026-01-01T16:13:34.943+0000] {processor.py:161} INFO - Started process (PID=5156) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T16:13:34.946+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T16:13:34.948+0000] {logging_mixin.py:188} INFO - [2026-01-01T16:13:34.947+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T16:13:34.977+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T16:13:35.017+0000] {logging_mixin.py:188} INFO - [2026-01-01T16:13:35.017+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T16:13:35.032+0000] {logging_mixin.py:188} INFO - [2026-01-01T16:13:35.032+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T16:13:35.055+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.120 seconds
+[2026-01-01T16:29:30.197+0000] {processor.py:161} INFO - Started process (PID=5161) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T16:29:30.207+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T16:29:30.210+0000] {logging_mixin.py:188} INFO - [2026-01-01T16:29:30.208+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T16:29:30.276+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T16:29:30.386+0000] {logging_mixin.py:188} INFO - [2026-01-01T16:29:30.384+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T16:29:30.450+0000] {logging_mixin.py:188} INFO - [2026-01-01T16:29:30.449+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T16:29:30.562+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.382 seconds
+[2026-01-01T16:49:26.780+0000] {processor.py:161} INFO - Started process (PID=5166) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T16:49:26.784+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T16:49:26.788+0000] {logging_mixin.py:188} INFO - [2026-01-01T16:49:26.786+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T16:49:26.822+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T16:49:26.866+0000] {logging_mixin.py:188} INFO - [2026-01-01T16:49:26.866+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T16:49:26.884+0000] {logging_mixin.py:188} INFO - [2026-01-01T16:49:26.883+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T16:49:26.913+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.143 seconds
+[2026-01-01T16:49:58.053+0000] {processor.py:161} INFO - Started process (PID=5171) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T16:49:58.057+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T16:49:58.060+0000] {logging_mixin.py:188} INFO - [2026-01-01T16:49:58.059+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T16:49:58.094+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T16:49:58.152+0000] {logging_mixin.py:188} INFO - [2026-01-01T16:49:58.152+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T16:49:58.168+0000] {logging_mixin.py:188} INFO - [2026-01-01T16:49:58.168+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T16:49:58.198+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.167 seconds
+[2026-01-01T17:05:53.148+0000] {processor.py:161} INFO - Started process (PID=5172) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T17:05:53.155+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T17:05:53.161+0000] {logging_mixin.py:188} INFO - [2026-01-01T17:05:53.159+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T17:05:53.221+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T17:05:53.327+0000] {logging_mixin.py:188} INFO - [2026-01-01T17:05:53.326+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T17:05:53.390+0000] {logging_mixin.py:188} INFO - [2026-01-01T17:05:53.388+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T17:05:53.494+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.364 seconds
+[2026-01-01T17:23:09.590+0000] {processor.py:161} INFO - Started process (PID=5177) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T17:23:09.593+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T17:23:09.596+0000] {logging_mixin.py:188} INFO - [2026-01-01T17:23:09.595+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T17:23:09.634+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T17:23:09.694+0000] {logging_mixin.py:188} INFO - [2026-01-01T17:23:09.693+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T17:23:09.713+0000] {logging_mixin.py:188} INFO - [2026-01-01T17:23:09.712+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T17:23:09.741+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.159 seconds
+[2026-01-01T17:24:03.795+0000] {processor.py:161} INFO - Started process (PID=5182) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T17:24:03.798+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T17:24:03.800+0000] {logging_mixin.py:188} INFO - [2026-01-01T17:24:03.799+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T17:24:03.842+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T17:24:03.886+0000] {logging_mixin.py:188} INFO - [2026-01-01T17:24:03.885+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T17:24:03.900+0000] {logging_mixin.py:188} INFO - [2026-01-01T17:24:03.900+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T17:24:03.925+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.140 seconds
+[2026-01-01T17:35:16.967+0000] {processor.py:161} INFO - Started process (PID=5185) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T17:35:16.970+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T17:35:16.974+0000] {logging_mixin.py:188} INFO - [2026-01-01T17:35:16.971+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T17:35:17.029+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T17:35:17.095+0000] {logging_mixin.py:188} INFO - [2026-01-01T17:35:17.095+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T17:35:17.124+0000] {logging_mixin.py:188} INFO - [2026-01-01T17:35:17.123+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T17:35:17.191+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.237 seconds
+[2026-01-01T17:52:00.636+0000] {processor.py:161} INFO - Started process (PID=5190) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T17:52:00.644+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T17:52:00.652+0000] {logging_mixin.py:188} INFO - [2026-01-01T17:52:00.647+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T17:52:00.728+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T17:52:00.880+0000] {logging_mixin.py:188} INFO - [2026-01-01T17:52:00.879+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T17:52:00.925+0000] {logging_mixin.py:188} INFO - [2026-01-01T17:52:00.924+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T17:52:01.043+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.428 seconds
+[2026-01-01T17:53:20.214+0000] {processor.py:161} INFO - Started process (PID=5195) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T17:53:20.217+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T17:53:20.220+0000] {logging_mixin.py:188} INFO - [2026-01-01T17:53:20.219+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T17:53:20.252+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T17:53:20.298+0000] {logging_mixin.py:188} INFO - [2026-01-01T17:53:20.297+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T17:53:20.320+0000] {logging_mixin.py:188} INFO - [2026-01-01T17:53:20.319+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T17:53:20.343+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.137 seconds
+[2026-01-01T18:05:41.016+0000] {processor.py:161} INFO - Started process (PID=5196) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T18:05:41.021+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T18:05:41.022+0000] {logging_mixin.py:188} INFO - [2026-01-01T18:05:41.021+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T18:05:41.054+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T18:05:41.095+0000] {logging_mixin.py:188} INFO - [2026-01-01T18:05:41.094+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T18:05:41.117+0000] {logging_mixin.py:188} INFO - [2026-01-01T18:05:41.117+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T18:05:41.144+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.138 seconds
+[2026-01-01T18:22:58.444+0000] {processor.py:161} INFO - Started process (PID=5203) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T18:22:58.448+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T18:22:58.454+0000] {logging_mixin.py:188} INFO - [2026-01-01T18:22:58.453+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T18:22:58.518+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T18:22:58.625+0000] {logging_mixin.py:188} INFO - [2026-01-01T18:22:58.624+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T18:22:58.680+0000] {logging_mixin.py:188} INFO - [2026-01-01T18:22:58.679+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T18:22:58.797+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.371 seconds
+[2026-01-01T18:25:01.756+0000] {processor.py:161} INFO - Started process (PID=5208) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T18:25:01.767+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T18:25:01.780+0000] {logging_mixin.py:188} INFO - [2026-01-01T18:25:01.777+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T18:25:01.985+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T18:25:02.076+0000] {logging_mixin.py:188} INFO - [2026-01-01T18:25:02.075+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T18:25:02.113+0000] {logging_mixin.py:188} INFO - [2026-01-01T18:25:02.113+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T18:25:02.189+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.462 seconds
+[2026-01-01T18:35:59.117+0000] {processor.py:161} INFO - Started process (PID=5213) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T18:35:59.127+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T18:35:59.131+0000] {logging_mixin.py:188} INFO - [2026-01-01T18:35:59.129+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T18:35:59.176+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T18:35:59.269+0000] {logging_mixin.py:188} INFO - [2026-01-01T18:35:59.267+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T18:35:59.301+0000] {logging_mixin.py:188} INFO - [2026-01-01T18:35:59.300+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T18:35:59.351+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.270 seconds
+[2026-01-01T18:54:50.090+0000] {processor.py:161} INFO - Started process (PID=5219) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T18:54:50.093+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T18:54:50.094+0000] {logging_mixin.py:188} INFO - [2026-01-01T18:54:50.094+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T18:54:50.118+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T18:54:50.184+0000] {logging_mixin.py:188} INFO - [2026-01-01T18:54:50.184+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T18:54:50.209+0000] {logging_mixin.py:188} INFO - [2026-01-01T18:54:50.208+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T18:54:50.237+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.153 seconds
+[2026-01-01T18:55:45.192+0000] {processor.py:161} INFO - Started process (PID=5225) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T18:55:45.195+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T18:55:45.197+0000] {logging_mixin.py:188} INFO - [2026-01-01T18:55:45.196+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T18:55:45.242+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T18:55:45.295+0000] {logging_mixin.py:188} INFO - [2026-01-01T18:55:45.295+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T18:55:45.323+0000] {logging_mixin.py:188} INFO - [2026-01-01T18:55:45.322+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T18:55:45.351+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.168 seconds
+[2026-01-01T19:12:55.199+0000] {processor.py:161} INFO - Started process (PID=5226) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T19:12:55.203+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T19:12:55.207+0000] {logging_mixin.py:188} INFO - [2026-01-01T19:12:55.206+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T19:12:55.273+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T19:12:55.373+0000] {logging_mixin.py:188} INFO - [2026-01-01T19:12:55.372+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T19:12:55.421+0000] {logging_mixin.py:188} INFO - [2026-01-01T19:12:55.421+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T19:12:55.519+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.333 seconds
+[2026-01-01T19:31:48.760+0000] {processor.py:161} INFO - Started process (PID=5231) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T19:31:48.775+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T19:31:48.783+0000] {logging_mixin.py:188} INFO - [2026-01-01T19:31:48.779+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T19:31:48.877+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T19:31:48.983+0000] {logging_mixin.py:188} INFO - [2026-01-01T19:31:48.982+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T19:31:49.026+0000] {logging_mixin.py:188} INFO - [2026-01-01T19:31:49.025+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T19:31:49.097+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.369 seconds
+[2026-01-01T19:36:54.412+0000] {processor.py:161} INFO - Started process (PID=5236) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T19:36:54.417+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T19:36:54.420+0000] {logging_mixin.py:188} INFO - [2026-01-01T19:36:54.419+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T19:36:54.465+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T19:36:54.511+0000] {logging_mixin.py:188} INFO - [2026-01-01T19:36:54.511+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T19:36:54.525+0000] {logging_mixin.py:188} INFO - [2026-01-01T19:36:54.525+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T19:36:54.558+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.158 seconds
+[2026-01-01T19:53:38.708+0000] {processor.py:161} INFO - Started process (PID=5243) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T19:53:38.716+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T19:53:38.730+0000] {logging_mixin.py:188} INFO - [2026-01-01T19:53:38.720+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T19:53:38.800+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T19:53:38.902+0000] {logging_mixin.py:188} INFO - [2026-01-01T19:53:38.901+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T19:53:38.932+0000] {logging_mixin.py:188} INFO - [2026-01-01T19:53:38.931+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T19:53:39.001+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.317 seconds
+[2026-01-01T20:10:30.538+0000] {processor.py:161} INFO - Started process (PID=5248) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T20:10:30.541+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T20:10:30.548+0000] {logging_mixin.py:188} INFO - [2026-01-01T20:10:30.544+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T20:10:30.608+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T20:10:30.697+0000] {logging_mixin.py:188} INFO - [2026-01-01T20:10:30.696+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T20:10:30.731+0000] {logging_mixin.py:188} INFO - [2026-01-01T20:10:30.730+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T20:10:30.835+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.313 seconds
+[2026-01-01T20:27:15.584+0000] {processor.py:161} INFO - Started process (PID=5253) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T20:27:15.587+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T20:27:15.591+0000] {logging_mixin.py:188} INFO - [2026-01-01T20:27:15.590+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T20:27:15.616+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T20:27:15.643+0000] {logging_mixin.py:188} INFO - [2026-01-01T20:27:15.642+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T20:27:15.654+0000] {logging_mixin.py:188} INFO - [2026-01-01T20:27:15.654+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T20:27:15.677+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.098 seconds
+[2026-01-01T20:30:37.313+0000] {processor.py:161} INFO - Started process (PID=5258) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T20:30:37.319+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T20:30:37.322+0000] {logging_mixin.py:188} INFO - [2026-01-01T20:30:37.321+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T20:30:37.356+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T20:30:37.419+0000] {logging_mixin.py:188} INFO - [2026-01-01T20:30:37.419+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T20:30:37.443+0000] {logging_mixin.py:188} INFO - [2026-01-01T20:30:37.443+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T20:30:37.492+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.188 seconds
+[2026-01-01T20:39:01.735+0000] {processor.py:161} INFO - Started process (PID=5265) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T20:39:01.748+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T20:39:01.758+0000] {logging_mixin.py:188} INFO - [2026-01-01T20:39:01.755+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T20:39:01.839+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T20:39:01.968+0000] {logging_mixin.py:188} INFO - [2026-01-01T20:39:01.967+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T20:39:02.027+0000] {logging_mixin.py:188} INFO - [2026-01-01T20:39:02.027+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T20:39:02.077+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.377 seconds
+[2026-01-01T20:55:40.368+0000] {processor.py:161} INFO - Started process (PID=5270) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T20:55:40.372+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T20:55:40.374+0000] {logging_mixin.py:188} INFO - [2026-01-01T20:55:40.373+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T20:55:40.405+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T20:55:40.460+0000] {logging_mixin.py:188} INFO - [2026-01-01T20:55:40.460+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T20:55:40.483+0000] {logging_mixin.py:188} INFO - [2026-01-01T20:55:40.483+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T20:55:40.608+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.253 seconds
+[2026-01-01T20:57:00.105+0000] {processor.py:161} INFO - Started process (PID=5275) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T20:57:00.112+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T20:57:00.115+0000] {logging_mixin.py:188} INFO - [2026-01-01T20:57:00.114+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T20:57:00.187+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T20:57:00.241+0000] {logging_mixin.py:188} INFO - [2026-01-01T20:57:00.240+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T20:57:00.258+0000] {logging_mixin.py:188} INFO - [2026-01-01T20:57:00.258+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T20:57:00.292+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.197 seconds
+[2026-01-01T21:15:55.483+0000] {processor.py:161} INFO - Started process (PID=5278) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:15:55.494+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T21:15:55.503+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:15:55.499+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:15:55.652+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:15:56.013+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:15:56.012+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T21:15:56.054+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:15:56.054+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T21:15:56.182+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.728 seconds
+[2026-01-01T21:17:14.103+0000] {processor.py:161} INFO - Started process (PID=5283) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:17:14.109+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T21:17:14.111+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:17:14.110+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:17:14.142+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:17:14.193+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:17:14.193+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T21:17:14.208+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:17:14.208+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T21:17:14.233+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.139 seconds
+[2026-01-01T21:18:08.601+0000] {processor.py:161} INFO - Started process (PID=5284) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:18:08.606+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T21:18:08.612+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:18:08.608+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:18:08.659+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:18:08.711+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:18:08.710+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T21:18:08.729+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:18:08.729+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T21:18:08.752+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.164 seconds
+[2026-01-01T21:34:53.659+0000] {processor.py:161} INFO - Started process (PID=5289) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:34:53.666+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T21:34:53.669+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:34:53.668+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:34:53.773+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:34:53.893+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:34:53.893+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T21:34:53.931+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:34:53.929+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T21:34:54.010+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.364 seconds
+[2026-01-01T21:36:37.334+0000] {processor.py:161} INFO - Started process (PID=5296) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:36:37.338+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T21:36:37.340+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:36:37.339+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:36:37.373+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:36:37.431+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:36:37.431+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T21:36:37.456+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:36:37.455+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T21:36:37.481+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.163 seconds
+[2026-01-01T21:38:49.245+0000] {processor.py:161} INFO - Started process (PID=5301) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:38:49.250+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T21:38:49.257+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:38:49.255+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:38:49.288+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:38:49.328+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:38:49.328+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T21:38:49.346+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:38:49.346+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T21:38:49.376+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.151 seconds
+[2026-01-01T21:57:15.627+0000] {processor.py:161} INFO - Started process (PID=5306) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:57:15.636+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T21:57:15.642+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:57:15.639+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:57:15.713+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:57:15.781+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:57:15.780+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T21:57:15.805+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:57:15.805+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T21:57:15.871+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.263 seconds
+[2026-01-01T21:58:34.391+0000] {processor.py:161} INFO - Started process (PID=5311) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:58:34.394+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T21:58:34.396+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:58:34.395+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:58:34.431+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T21:58:34.480+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:58:34.480+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T21:58:34.499+0000] {logging_mixin.py:188} INFO - [2026-01-01T21:58:34.499+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T21:58:34.529+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.150 seconds
+[2026-01-01T22:00:56.281+0000] {processor.py:161} INFO - Started process (PID=5314) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T22:00:56.285+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T22:00:56.287+0000] {logging_mixin.py:188} INFO - [2026-01-01T22:00:56.286+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T22:00:56.320+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T22:00:56.431+0000] {logging_mixin.py:188} INFO - [2026-01-01T22:00:56.429+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T22:00:56.482+0000] {logging_mixin.py:188} INFO - [2026-01-01T22:00:56.482+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T22:00:56.566+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.293 seconds
+[2026-01-01T22:19:47.001+0000] {processor.py:161} INFO - Started process (PID=5319) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T22:19:47.007+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T22:19:47.012+0000] {logging_mixin.py:188} INFO - [2026-01-01T22:19:47.011+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T22:19:47.060+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T22:19:47.143+0000] {logging_mixin.py:188} INFO - [2026-01-01T22:19:47.142+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T22:19:47.179+0000] {logging_mixin.py:188} INFO - [2026-01-01T22:19:47.178+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T22:19:47.251+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.262 seconds
+[2026-01-01T22:21:05.709+0000] {processor.py:161} INFO - Started process (PID=5324) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T22:21:05.712+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T22:21:05.714+0000] {logging_mixin.py:188} INFO - [2026-01-01T22:21:05.713+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T22:21:05.750+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T22:21:05.796+0000] {logging_mixin.py:188} INFO - [2026-01-01T22:21:05.796+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T22:21:05.819+0000] {logging_mixin.py:188} INFO - [2026-01-01T22:21:05.819+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T22:21:05.843+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.146 seconds
+[2026-01-01T22:39:40.594+0000] {processor.py:161} INFO - Started process (PID=5325) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T22:39:40.599+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T22:39:40.602+0000] {logging_mixin.py:188} INFO - [2026-01-01T22:39:40.601+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T22:39:40.646+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T22:39:40.705+0000] {logging_mixin.py:188} INFO - [2026-01-01T22:39:40.705+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T22:39:40.727+0000] {logging_mixin.py:188} INFO - [2026-01-01T22:39:40.727+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T22:39:40.770+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.189 seconds
+[2026-01-01T22:41:50.057+0000] {processor.py:161} INFO - Started process (PID=5332) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T22:41:50.065+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T22:41:50.071+0000] {logging_mixin.py:188} INFO - [2026-01-01T22:41:50.070+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T22:41:50.117+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T22:41:50.198+0000] {logging_mixin.py:188} INFO - [2026-01-01T22:41:50.198+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T22:41:50.229+0000] {logging_mixin.py:188} INFO - [2026-01-01T22:41:50.229+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T22:41:50.300+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.257 seconds
+[2026-01-01T22:42:44.036+0000] {processor.py:161} INFO - Started process (PID=5337) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T22:42:44.040+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T22:42:44.041+0000] {logging_mixin.py:188} INFO - [2026-01-01T22:42:44.040+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T22:42:44.062+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T22:42:44.102+0000] {logging_mixin.py:188} INFO - [2026-01-01T22:42:44.102+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T22:42:44.124+0000] {logging_mixin.py:188} INFO - [2026-01-01T22:42:44.124+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T22:42:44.153+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.133 seconds
+[2026-01-01T23:00:51.470+0000] {processor.py:161} INFO - Started process (PID=5338) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T23:00:51.473+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T23:00:51.474+0000] {logging_mixin.py:188} INFO - [2026-01-01T23:00:51.474+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T23:00:51.510+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T23:00:51.556+0000] {logging_mixin.py:188} INFO - [2026-01-01T23:00:51.555+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T23:00:51.574+0000] {logging_mixin.py:188} INFO - [2026-01-01T23:00:51.574+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T23:00:51.600+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.138 seconds
+[2026-01-01T23:01:21.984+0000] {processor.py:161} INFO - Started process (PID=5343) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T23:01:21.988+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T23:01:21.990+0000] {logging_mixin.py:188} INFO - [2026-01-01T23:01:21.989+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T23:01:22.095+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T23:01:22.147+0000] {logging_mixin.py:188} INFO - [2026-01-01T23:01:22.147+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T23:01:22.175+0000] {logging_mixin.py:188} INFO - [2026-01-01T23:01:22.175+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T23:01:22.215+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.239 seconds
+[2026-01-01T23:18:32.480+0000] {processor.py:161} INFO - Started process (PID=5346) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T23:18:32.489+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T23:18:32.510+0000] {logging_mixin.py:188} INFO - [2026-01-01T23:18:32.505+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T23:18:32.580+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T23:18:32.639+0000] {logging_mixin.py:188} INFO - [2026-01-01T23:18:32.639+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T23:18:32.663+0000] {logging_mixin.py:188} INFO - [2026-01-01T23:18:32.663+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T23:18:32.711+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.249 seconds
+[2026-01-01T23:37:17.307+0000] {processor.py:161} INFO - Started process (PID=5351) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T23:37:17.311+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T23:37:17.312+0000] {logging_mixin.py:188} INFO - [2026-01-01T23:37:17.311+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T23:37:17.339+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T23:37:17.380+0000] {logging_mixin.py:188} INFO - [2026-01-01T23:37:17.380+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T23:37:17.399+0000] {logging_mixin.py:188} INFO - [2026-01-01T23:37:17.399+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T23:37:17.428+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.134 seconds
+[2026-01-01T23:55:45.622+0000] {processor.py:161} INFO - Started process (PID=5356) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T23:55:45.634+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T23:55:45.637+0000] {logging_mixin.py:188} INFO - [2026-01-01T23:55:45.636+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T23:55:45.689+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T23:55:45.785+0000] {logging_mixin.py:188} INFO - [2026-01-01T23:55:45.785+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T23:55:45.818+0000] {logging_mixin.py:188} INFO - [2026-01-01T23:55:45.817+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T23:55:45.886+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.293 seconds
+[2026-01-01T23:57:55.074+0000] {processor.py:161} INFO - Started process (PID=5361) to work on /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T23:57:55.081+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/load_logistics_data.py for tasks to queue
+[2026-01-01T23:57:55.084+0000] {logging_mixin.py:188} INFO - [2026-01-01T23:57:55.083+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T23:57:55.148+0000] {processor.py:840} INFO - DAG(s) 'load_logistics_data' retrieved from /opt/airflow/dags/load_logistics_data.py
+[2026-01-01T23:57:55.220+0000] {logging_mixin.py:188} INFO - [2026-01-01T23:57:55.219+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-01T23:57:55.244+0000] {logging_mixin.py:188} INFO - [2026-01-01T23:57:55.244+0000] {dag.py:3823} INFO - Setting next_dagrun for load_logistics_data to None, run_after=None
+[2026-01-01T23:57:55.305+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/load_logistics_data.py took 0.244 seconds

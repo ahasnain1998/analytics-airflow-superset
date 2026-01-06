@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Airflow
+airflow/logs/
+airflow/plugins/__pycache__/
+airflow/webserver_config.py
+
+# Superset
+superset_home/
+superset.db
+
+# Databases
+*.db
+*.sqlite
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+
+# Docker
+*.log
